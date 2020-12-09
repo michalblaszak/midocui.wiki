@@ -1,5 +1,5 @@
-UI Architecture Setup
-=====================
+Desktop
+=======
 The root of the UI design is Desktop component.
 It contains the following components:
 1. System level menu bar - it's different and independent from window level menu bars.
