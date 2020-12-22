@@ -1,0 +1,1 @@
+Desktop is a special, root-level window holding all other windows and delegating user events to the active window.
